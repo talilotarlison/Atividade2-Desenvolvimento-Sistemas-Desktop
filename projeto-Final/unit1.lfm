@@ -1,0 +1,210 @@
+object Form1: TForm1
+  Left = 517
+  Height = 817
+  Top = 97
+  Width = 978
+  Caption = 'Entrega Simples'
+  ClientHeight = 817
+  ClientWidth = 978
+  LCLVersion = '4.4.0.0'
+  OnCreate = FormCreate
+  object Label6: TLabel
+    Left = 552
+    Height = 15
+    Top = 54
+    Width = 14
+    Caption = 'ID:'
+    OnClick = Label6Click
+  end
+  object EditID: TEdit
+    Left = 576
+    Height = 23
+    Top = 55
+    Width = 240
+    TabOrder = 0
+    OnChange = EditIDChange
+  end
+  object Label1: TLabel
+    Left = 58
+    Height = 15
+    Top = 54
+    Width = 54
+    Caption = 'Descricao:'
+    OnClick = Label1Click
+  end
+  object EditDesc: TEdit
+    Left = 152
+    Height = 23
+    Top = 54
+    Width = 202
+    TabOrder = 1
+  end
+  object Label2: TLabel
+    Left = 58
+    Height = 15
+    Top = 86
+    Width = 28
+    Caption = 'Peso:'
+  end
+  object EditPeso: TEdit
+    Left = 152
+    Height = 23
+    Top = 86
+    Width = 202
+    TabOrder = 2
+    OnChange = EditPesoChange
+  end
+  object Label3: TLabel
+    Left = 56
+    Height = 15
+    Top = 116
+    Width = 84
+    Caption = 'CEP Remetente:'
+    OnClick = Label3Click
+  end
+  object EditCepRem: TEdit
+    Left = 152
+    Height = 23
+    Top = 116
+    Width = 202
+    TabOrder = 3
+  end
+  object Label4: TLabel
+    Left = 56
+    Height = 15
+    Top = 150
+    Width = 90
+    Caption = 'CEP Destinatario:'
+    OnClick = Label4Click
+  end
+  object EditCepDest: TEdit
+    Left = 152
+    Height = 23
+    Top = 150
+    Width = 202
+    TabOrder = 4
+  end
+  object Label5: TLabel
+    Left = 58
+    Height = 15
+    Top = 182
+    Width = 35
+    Caption = 'Status:'
+    OnClick = Label5Click
+  end
+  object EditStatus: TEdit
+    Left = 152
+    Height = 23
+    Top = 182
+    Width = 202
+    TabOrder = 5
+    Text = '(Postado, A caminho, Entregue)'
+    OnChange = EditStatusChange
+  end
+  object BtnSalvar: TButton
+    Left = 58
+    Height = 40
+    Top = 222
+    Width = 84
+    Caption = 'Salvar'
+    TabOrder = 6
+    OnClick = BtnSalvarClick
+  end
+  object BtnConsultar: TButton
+    Left = 576
+    Height = 32
+    Top = 99
+    Width = 102
+    Caption = 'Buscar'
+    TabOrder = 7
+    OnClick = BtnConsultarClick
+  end
+  object BtnEditar: TButton
+    Left = 160
+    Height = 40
+    Top = 222
+    Width = 80
+    Caption = 'Atualizar'
+    TabOrder = 8
+    OnClick = BtnEditarClick
+  end
+  object BtnListar: TButton
+    Left = 872
+    Height = 40
+    Top = 280
+    Width = 80
+    Caption = 'Listar Todos'
+    TabOrder = 9
+    OnClick = BtnListarClick
+  end
+  object MemoLista: TMemo
+    Left = 16
+    Height = 474
+    Top = 328
+    Width = 945
+    Lines.Strings = (
+      'Memo1'
+    )
+    ReadOnly = True
+    ScrollBars = ssVertical
+    TabOrder = 10
+    OnChange = MemoListaChange
+  end
+  object Label7: TLabel
+    Left = 176
+    Height = 15
+    Top = 14
+    Width = 121
+    Caption = 'Cadastrar/Editar Dados'
+    OnClick = Label7Click
+  end
+  object Label8: TLabel
+    Left = 648
+    Height = 15
+    Top = 21
+    Width = 114
+    Caption = 'Buscar/Apagar Dados'
+    OnClick = Label8Click
+  end
+  object Label9: TLabel
+    Left = 428
+    Height = 15
+    Top = 293
+    Width = 82
+    Caption = 'Todos os Dados'
+  end
+  object BtnDeletar: TButton
+    Left = 688
+    Height = 32
+    Top = 99
+    Width = 112
+    Caption = 'Deletar'
+    TabOrder = 11
+    OnClick = BtnDeletarClick
+  end
+  object SQLite3Connection1: TSQLite3Connection
+    Connected = False
+    LoginPrompt = False
+    DatabaseName = 'entregas.db'
+    KeepConnection = False
+    Transaction = SQLTransaction1
+    AlwaysUseBigint = False
+    Left = 432
+    Top = 48
+  end
+  object SQLTransaction1: TSQLTransaction
+    Active = False
+    Database = SQLite3Connection1
+    Left = 432
+    Top = 102
+  end
+  object SQLQuery1: TSQLQuery
+    FieldDefs = <>
+    Database = SQLite3Connection1
+    Transaction = SQLTransaction1
+    Params = <>
+    Macros = <>
+    Left = 432
+    Top = 150
+  end
+end

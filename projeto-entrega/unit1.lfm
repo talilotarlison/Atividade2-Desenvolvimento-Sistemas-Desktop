@@ -1,0 +1,98 @@
+object Form1: TForm1
+  Caption = 'Entrega Simples'
+  ClientHeight = 300
+  ClientWidth = 400
+  OnCreate = FormCreate
+  object Label6: TLabel
+    Caption = 'ID'
+    Left = 10
+    Top = 10
+  end
+  object EditID: TEdit
+    Left = 80
+    Top = 10
+    Width = 50
+  end
+  object Label1: TLabel
+    Caption = 'Descricao'
+    Left = 10
+    Top = 40
+  end
+  object EditDesc: TEdit
+    Left = 80
+    Top = 40
+    Width = 200
+  end
+  object Label2: TLabel
+    Caption = 'Peso'
+    Left = 10
+    Top = 70
+  end
+  object EditPeso: TEdit
+    Left = 80
+    Top = 70
+    Width = 100
+  end
+  object Label3: TLabel
+    Caption = 'CEP Rem'
+    Left = 10
+    Top = 100
+  end
+  object EditCepRem: TEdit
+    Left = 80
+    Top = 100
+    Width = 100
+  end
+  object Label4: TLabel
+    Caption = 'CEP Dest'
+    Left = 10
+    Top = 130
+  end
+  object EditCepDest: TEdit
+    Left = 80
+    Top = 130
+    Width = 100
+  end
+  object Label5: TLabel
+    Caption = 'Status'
+    Left = 10
+    Top = 160
+  end
+  object EditStatus: TEdit
+    Left = 80
+    Top = 160
+    Width = 100
+  end
+  object BtnSalvar: TButton
+    Caption = 'Salvar'
+    Left = 10
+    Top = 200
+    OnClick = BtnSalvarClick
+  end
+  object BtnConsultar: TButton
+    Caption = 'Consultar'
+    Left = 90
+    Top = 200
+    OnClick = BtnConsultarClick
+  end
+  object BtnEditar: TButton
+    Caption = 'Editar'
+    Left = 190
+    Top = 200
+    OnClick = BtnEditarClick
+  end
+  object SQLite3Connection1: TSQLite3Connection
+    Left = 300
+    Top = 10
+  end
+  object SQLTransaction1: TSQLTransaction
+    Left = 300
+    Top = 50
+  end
+  object SQLQuery1: TSQLQuery
+    DataBase = SQLite3Connection1
+    Transaction = SQLTransaction1
+    Left = 300
+    Top = 90
+  end
+end
